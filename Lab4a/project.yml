@@ -1,0 +1,28 @@
+:project:
+  :build_root: build
+  :test_file_prefix: test_
+
+:paths:
+  :source:
+    - src/**
+  :include:
+    - inc/**
+  :test:
+    - test/**
+
+:plugins:
+  :enabled:
+    - module_generator
+    - gcov
+
+:gcov:
+  :reports:
+    - HtmlDetailed
+
+:cmock:
+  :mock_prefix: Mock
+  :plugins:
+    - callback
+    - array
+    - return_thru_ptr
+    - ignore_arg
